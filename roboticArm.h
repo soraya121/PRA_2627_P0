@@ -15,7 +15,7 @@ class RoboticArm {
 		double getX() const;
 		double getY() const;
 		double getZ() const;
-		bool sujetando() const;
+		bool getSujetando() const; //nombre diferente al atributo para que no se 					    //confundan
 
 		//método grab
 		void grab();
